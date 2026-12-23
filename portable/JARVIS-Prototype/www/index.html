@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JARVIS</title>
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <main id="shell" class="asleep">
+    <div class="corners"></div>
+    <button id="orb" type="button" aria-label="Wake Jarvis">
+      <canvas id="core"></canvas>
+      <span class="mark">JARVIS</span>
+    </button>
+    <div id="clock" class="clock">
+      <strong id="time">--:--</strong>
+      <span id="date"></span>
+    </div>
+    <p id="said" class="said"></p>
+    <aside id="cards" class="cards" hidden></aside>
+    <section id="viewer" class="viewer" hidden></section>
+    <div id="meter" class="meter"></div>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
